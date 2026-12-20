@@ -4,6 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sherlon Serrano | Portafolio</title>
+    <meta name="description" content="Portafolio de Sherlon Serrano, desarrollador web junior con más de 15 años de experiencia en operaciones y gestión de negocio.">
+    <meta name="theme-color" content="#202124">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sherlon Serrano | Portafolio">
+    <meta property="og:description" content="Desarrollador web junior. Proyectos, trayectoria y apuntes de desarrollo.">
+    <meta property="og:url" content="https://github.com/SherlonSerrano/SherlonSerrano.github.io.git">
+    <meta property="og:image" content="img/perfil.jpeg">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="favicon.png">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -15,10 +22,13 @@
         <div class="logo">
             &lt;SS/&gt;
         </div>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
         <ul>
             <li><a href="#inicio">Inicio</a></li>
             <li><a href="#sobre-mi">Sobre mí</a></li>
+            <!-- <li><a href="#trayectoria">Trayectoria</a></li> -->
             <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#dev-notes">Dev Notes</a></li>
             <li><a href="#habilidades">Habilidades</a></li>
             <li><a href="#contacto">Contacto</a></li>
         </ul>
@@ -38,14 +48,30 @@
             <a href="cv.pdf" class="btn-cv" download>
                 Descargar CV
             </a>
-            <a href="#sobre-mi" class="scroll-down" aria-label="Ir a Sobre mí">
-                <span class="mouse"><span class="wheel"></span></span>
+            <a href="#contacto" class="btn-contacto">
+                Contactarme
             </a>
         </div>
-        <div class="scroll-down">
-            ↓
-        </div>
+        <a href="#sobre-mi" class="scroll-down" aria-label="Ir a Sobre mí">
+            <span class="mouse"><span class="wheel"></span></span>
+        </a>
     </header>
+
+    <!-- Cifras -->
+    <!-- <div class="stats">
+        <div class="stat">
+            <strong>15+</strong>
+            <span>años de experiencia</span>
+        </div>
+        <div class="stat">
+            <strong>1</strong>
+            <span>proyecto en producción</span>
+        </div>
+        <div class="stat">
+            <strong>C1</strong>
+            <span>inglés avanzado</span>
+        </div>
+    </div> -->
 
     <!-- Sobre mí -->
     <section id="sobre-mi">
@@ -55,6 +81,64 @@
             Trabajo con HTML, CSS, JavaScript, PHP y SQL (MySQL), y sigo aprendiendo Java y C#. Combino mi visión de negocio con orientación a resultados y la capacidad de automatizar procesos para crear soluciones web útiles, modernas y enfocadas en el usuario.
         </p>
     </section>
+
+    <!-- Trayectoria -->
+    <!-- <section id="trayectoria">
+        <h2>Trayectoria</h2>
+
+        <h3 class="subtitulo">Experiencia</h3>
+        <div class="timeline">
+            <div class="timeline-item">
+                <span class="timeline-fecha">2019 – Presente</span>
+                <h4>Encargado de Administración y Operaciones</h4>
+                <p class="lugar">Pastelería Dulce Mordida</p>
+                <p>Gestión integral de pedidos, inventario y atención al cliente. Marketing digital, control de ventas y reportes mensuales con KPIs para la toma de decisiones.</p>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-fecha">2014 – 2016</span>
+                <h4>Especialista Operaciones Centralizadas – Gestión CTS</h4>
+                <p class="lugar">BBVA</p>
+                <p>Supervisión y capacitación de 2 proveedores externos. Implementación de herramientas para optimizar tiempos de procesos tercerizados.</p>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-fecha">2011 – 2014</span>
+                <h4>Gestor Operaciones Centralizadas – Gestión CTS</h4>
+                <p class="lugar">BBVA</p>
+                <p>Control y seguimiento de bases de datos en Excel, abonos masivos por campaña, cuadros de control semanales y atención de reclamos.</p>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-fecha">2010 – 2011</span>
+                <h4>Jefe de Atención al Público</h4>
+                <p class="lugar">BBVA</p>
+                <p>Control de las operaciones diarias de la oficina y responsabilidad sobre el manejo de efectivo y especies valoradas.</p>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-fecha">2008 – 2009</span>
+                <h4>Asesor de Servicios</h4>
+                <p class="lugar">BBVA</p>
+                <p>Transacciones financieras, atención al cliente y venta de productos financieros.</p>
+            </div>
+        </div>
+
+        <h3 class="subtitulo">Educación</h3>
+        <div class="timeline">
+            <div class="timeline-item">
+                <span class="timeline-fecha">2025 – Presente</span>
+                <h4>Desarrollo de Software (4to ciclo)</h4>
+                <p class="lugar">Instituto San Ignacio de Loyola (ISIL)</p>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-fecha">2005 – 2010</span>
+                <h4>Economía (7 ciclos aprobados)</h4>
+                <p class="lugar">Universidad Nacional Federico Villarreal</p>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-fecha">2005 – 2008</span>
+                <h4>Inglés, nivel avanzado</h4>
+                <p class="lugar">Instituto Cultural Peruano Norteamericano</p>
+            </div>
+        </div>
+    </section> -->
 
     <!-- Proyectos -->
     <section id="proyectos">
@@ -79,16 +163,113 @@
         </div>
     </section>
 
+    <!-- Dev Notes -->
+    <section id="dev-notes">
+        <h2>Dev Notes</h2>
+        <p class="intro-notes">
+            Apuntes, comandos y herramientas útiles que voy aprendiendo en el camino.
+        </p>
+        <div class="cards">
+            <article class="card note">
+                <span class="tag">Git</span>
+                <span class="fecha">20 dic 2026</span>
+                <h3>Cómo subir archivos a GitHub</h3>
+                <p>Los tres comandos básicos para enviar tus cambios al repositorio.</p>
+                <div class="codigo">
+                    <button class="btn-copiar" type="button">Copiar</button>
+                    <pre><code>
+git add .
+git commit -m "Describe tu cambio"
+git push
+                    </code></pre>
+                </div>
+            </article>
+
+            <article class="card note">
+                <span class="tag">Git</span>
+                <span class="fecha">20 dic 2026</span>
+                <h3>Comandos de Git para el día a día</h3>
+                <p>Para saber en qué estado está tu proyecto y traer cambios del repositorio.</p>
+                <div class="codigo">
+                    <button class="btn-copiar" type="button">Copiar</button>
+                    <pre><code>
+git status
+git log --oneline
+git pull
+git branch
+                    </code></pre>
+                </div>
+            </article>
+
+            <article class="card note">
+                <span class="tag">VS Code</span>
+                <span class="fecha">20 dic 2026</span>
+                <h3>Extensiones útiles de VS Code</h3>
+                <p>
+                    <strong>Live Server:</strong> recarga la página al guardar.<br>
+                    <strong>Prettier:</strong> formatea tu código automáticamente.<br>
+                    <strong>Auto Rename Tag:</strong> renombra la etiqueta de cierre al cambiar la de apertura.
+                </p>
+            </article>
+        </div>
+    </section>
+
     <!-- Habilidades -->
     <section id="habilidades">
         <h2>Habilidades</h2>
-        <div class="skills">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>Git</span>
-            <span>GitHub</span>
-            <span>Responsive Design</span>
+        <div class="skills-grupo">
+            <h3>Frontend</h3>
+            <div class="skills">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Responsive Design</span>
+            </div>
+        </div>
+
+        <div class="skills-grupo">
+            <h3>Backend y bases de datos</h3>
+            <div class="skills">
+                <span>PHP</span>
+                <span>SQL (MySQL)</span>
+            </div>
+        </div>
+
+        <div class="skills-grupo">
+            <h3>Herramientas</h3>
+            <div class="skills">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Excel avanzado</span>
+            </div>
+        </div>
+
+        <div class="skills-grupo">
+            <h3>En formación</h3>
+            <div class="skills skills-claro">
+                <span>Java</span>
+                <span>C#</span>
+            </div>
+        </div>
+
+        <div class="skills-grupo">
+            <h3>Competencias</h3>
+            <div class="skills skills-claro">
+                <span>Análisis de datos</span>
+                <span>Gestión de equipos</span>
+                <span>Resolución de conflictos</span>
+                <span>Orientación al cliente</span>
+                <span>Liderazgo</span>
+            </div>
+        </div>
+
+        <div class="skills-grupo">
+            <h3>Idiomas</h3>
+            <div class="skills skills-claro">
+                <span>Español (nativo)</span>
+                <span>Inglés (avanzado)</span>
+            </div>
         </div>
     </section>
 
@@ -115,9 +296,13 @@
         </div>
     </section>
 
+    <a href="#inicio" class="volver-arriba" aria-label="Volver arriba">↑</a>
+
     <footer>
         <h3 class="footer-brand">&lt;SS/&gt;</h3>
         <p>© 2026 Sherlon Serrano</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
